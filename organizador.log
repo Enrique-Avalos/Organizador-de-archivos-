@@ -1,0 +1,57 @@
+2026-04-09 09:47:28,905 - INFO - El script ha iniciado la organización.
+2026-04-09 09:51:50,552 - INFO - El script ha iniciado la organización.
+2026-04-09 09:51:53,419 - INFO - Movido: 14393.0.161119-1705.RS1_REFRESH_SERVER_EVAL_X64FRE_ES-ES.ISO -> sin_categoria
+2026-04-09 09:51:53,476 - INFO - Movido: 17763.3650.221105-1748.rs5_release_svc_refresh_SERVER_EVAL_x64FRE_es-es.iso -> sin_categoria
+2026-04-09 09:51:53,534 - INFO - Movido: android-studio-panda1-windows.exe -> ejecutables
+2026-04-09 09:51:53,600 - INFO - Movido: AnyDesk.exe -> ejecutables
+2026-04-09 09:51:53,662 - INFO - Movido: Bitwarden-Installer-2024.6.3.exe -> ejecutables
+2026-04-09 09:51:53,717 - INFO - Movido: BraveBrowserSetup-BRV011.exe -> ejecutables
+2026-04-09 09:51:53,775 - INFO - Movido: BuenCafe.sql -> sin_categoria
+2026-04-09 09:51:53,829 - INFO - Movido: CapCut_7613115703947853842_installer.exe -> ejecutables
+2026-04-09 09:51:53,885 - INFO - Movido: ChromeSetup.exe -> ejecutables
+2026-04-09 09:51:53,944 - INFO - Movido: cpu-z_2.09-en.exe -> ejecutables
+2026-04-09 09:51:54,006 - INFO - Movido: Darcula_Theme.vsix -> sin_categoria
+2026-04-09 09:51:54,064 - INFO - Movido: debian-13.0.0-amd64-DVD-1.iso -> sin_categoria
+2026-04-09 09:51:54,165 - INFO - Movido: desktop.ini -> sin_categoria
+2026-04-09 09:51:54,304 - INFO - Movido: DFABD.ova -> sin_categoria
+2026-04-09 09:51:54,644 - INFO - Movido: Eraser 6.2.0.2993.exe -> ejecutables
+2026-04-09 09:51:54,784 - INFO - Movido: Estrella_pin.webp -> sin_categoria
+2026-04-09 09:51:54,863 - INFO - Movido: extensiones-de-video-hevc-del-fabricante-del-dispositivo-2-4-43-0.appxbundle -> sin_categoria
+2026-04-09 09:51:54,925 - INFO - Movido: Fing.exe -> ejecutables
+2026-04-09 09:51:54,983 - INFO - Movido: flstudio_win64_25.2.2.5154.exe -> ejecutables
+2026-04-09 09:51:55,060 - INFO - Movido: FreeMat-4.2-Setup.exe -> ejecutables
+2026-04-09 09:51:55,263 - INFO - Movido: Git-2.52.0-64-bit.exe -> ejecutables
+2026-04-09 09:51:55,349 - INFO - Movido: GitHubDesktopSetup-x64.exe -> ejecutables
+2026-04-09 09:51:55,415 - INFO - Movido: install.cmd -> ejecutables
+2026-04-09 09:51:55,487 - INFO - Movido: InstallCmdWrapper.exe -> ejecutables
+2026-04-09 09:51:55,605 - INFO - Movido: JavaSetup8u401.exe -> ejecutables
+2026-04-09 09:51:55,665 - INFO - Movido: jdk-22_windows-x64_bin.exe -> ejecutables
+2026-04-09 09:51:55,727 - INFO - Movido: jdk-25_windows-x64_bin.exe -> ejecutables
+2026-04-09 09:51:55,782 - INFO - Movido: Microsoft.Services.Store.winmd -> sin_categoria
+2026-04-09 09:51:55,840 - INFO - Movido: MSTeamsSetup.exe -> ejecutables
+2026-04-09 09:51:55,899 - INFO - Movido: neptuno.bak -> sin_categoria
+2026-04-09 09:51:55,962 - INFO - Movido: Notion Setup 4.14.0.exe -> ejecutables
+2026-04-09 09:51:56,017 - INFO - Movido: OBS-Studio-31.0.2-Windows-Installer.exe -> ejecutables
+2026-04-09 09:51:56,081 - INFO - Movido: Obsidian-1.12.7.exe -> ejecutables
+2026-04-09 09:51:56,140 - INFO - Movido: octave-10.2.0-w64-installer.exe -> ejecutables
+2026-04-09 09:51:56,207 - INFO - Movido: OfficeSetup (1).exe -> ejecutables
+2026-04-09 09:51:56,263 - INFO - Movido: OfficeSetup.exe -> ejecutables
+2026-04-09 09:51:56,322 - INFO - Movido: Packet_Tracer822_64bit_setup_signed.exe -> ejecutables
+2026-04-09 09:51:56,378 - INFO - Movido: postgresql-18.3-1-windows-x64.exe -> ejecutables
+2026-04-09 09:51:56,450 - INFO - Movido: python-3.14.3-amd64.exe -> ejecutables
+2026-04-09 09:51:56,507 - INFO - Movido: python-manager-26.0.msix -> sin_categoria
+2026-04-09 09:51:56,564 - INFO - Movido: SQLEXPR_x64_ENU.exe -> ejecutables
+2026-04-09 09:51:56,618 - INFO - Movido: SteamSetup.exe -> ejecutables
+2026-04-09 09:51:56,679 - INFO - Movido: VirtualBox-7.1.12-169651-Win.exe -> ejecutables
+2026-04-09 09:51:56,739 - INFO - Movido: VisualStudioSetup.exe -> ejecutables
+2026-04-09 09:51:56,817 - INFO - Movido: VSCodeUserSetup-x64-1.87.2.exe -> ejecutables
+2026-04-09 09:51:56,918 - INFO - Movido: winrar-x64-700es.exe -> ejecutables
+2026-04-09 09:51:57,183 - INFO - Notificación enviada: ¡He terminado de organizar tus ejecutables! (34 movidos)
+2026-04-09 09:51:57,184 - INFO - Archivos existentes organizados en C:\Users\luise\Downloads
+2026-04-09 15:58:29,565 - INFO - El script ha iniciado la organización.
+2026-04-09 15:58:42,646 - INFO - Movido: Dicen que en la vida se necesitan 5 hobbies_ uno....xlsx -> Documentos
+2026-04-09 15:58:42,755 - INFO - Notificación enviada: ✨ Proceso terminado con éxito.
+2026-04-09 15:58:42,756 - INFO - Archivos existentes organizados en E:\
+2026-04-09 16:09:37,326 - INFO - El script ha iniciado la organización.
+2026-04-09 16:10:21,598 - INFO - Notificación enviada: ✨ Proceso terminado con éxito.
+2026-04-09 16:10:21,645 - INFO - Archivos existentes organizados en C:\Users\luise\Downloads
